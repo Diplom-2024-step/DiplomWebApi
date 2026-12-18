@@ -18,8 +18,8 @@ jobs:
       with:
         dotnet-version: 8.0.x
     - name: Restore dependencies
-      run: dotnet restore UnitTests/UnitTests.csproj
+      run: dotnet restore UnitTests/AnytourApi.UnitTests.csproj
     - name: Build
-      run: dotnet build UnitTests/UnitTests.csproj --configuration Release --no-restore
+      run: dotnet build UnitTests/AnytourApi.UnitTests.csproj --configuration Release --no-restore
     - name: Test
-      run: dotnet test UnitTests/UnitTests.csproj --configuration Release --no-build --verbosity normal
+      run: dotnet test UnitTests/AnytourApi.UnitTests.csproj --configuration Release --no-build --verbosity normal
